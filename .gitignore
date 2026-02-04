@@ -1,0 +1,40 @@
+# Dependências
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testes
+coverage/
+.pytest_cache/
+.nyc_output/
+
+# Temporários
+tmp/
+temp/
+*.tmp
